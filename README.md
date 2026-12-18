@@ -39,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0152-maximum-product-subarray](https://github.com/prashant8941/DSA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prashant8941/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/prashant8941/DSA/tree/master/0169-majority-element) |
+| [0174-dungeon-game](https://github.com/prashant8941/DSA/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/prashant8941/DSA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/prashant8941/DSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/prashant8941/DSA/tree/master/0200-number-of-islands) |
@@ -370,6 +371,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0063-unique-paths-ii](https://github.com/prashant8941/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/prashant8941/DSA/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/prashant8941/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0174-dungeon-game](https://github.com/prashant8941/DSA/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/prashant8941/DSA/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/prashant8941/DSA/tree/master/0221-maximal-square) |
 | [0542-01-matrix](https://github.com/prashant8941/DSA/tree/master/0542-01-matrix) |
@@ -406,6 +408,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0132-palindrome-partitioning-ii](https://github.com/prashant8941/DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/prashant8941/DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/prashant8941/DSA/tree/master/0152-maximum-product-subarray) |
+| [0174-dungeon-game](https://github.com/prashant8941/DSA/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/prashant8941/DSA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/prashant8941/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/prashant8941/DSA/tree/master/0213-house-robber-ii) |
