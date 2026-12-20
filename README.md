@@ -337,6 +337,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0628-maximum-product-of-three-numbers](https://github.com/prashant8941/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0650-2-keys-keyboard](https://github.com/prashant8941/DSA/tree/master/0650-2-keys-keyboard) |
 | [0866-rectangle-overlap](https://github.com/prashant8941/DSA/tree/master/0866-rectangle-overlap) |
+| [1025-divisor-game](https://github.com/prashant8941/DSA/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/prashant8941/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1240-stone-game-ii](https://github.com/prashant8941/DSA/tree/master/1240-stone-game-ii) |
 | [1329-minimum-cost-to-move-chips-to-the-same-position](https://github.com/prashant8941/DSA/tree/master/1329-minimum-cost-to-move-chips-to-the-same-position) |
@@ -443,6 +444,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0977-distinct-subsequences-ii](https://github.com/prashant8941/DSA/tree/master/0977-distinct-subsequences-ii) |
 | [0978-longest-turbulent-subarray](https://github.com/prashant8941/DSA/tree/master/0978-longest-turbulent-subarray) |
 | [0983-minimum-cost-for-tickets](https://github.com/prashant8941/DSA/tree/master/0983-minimum-cost-for-tickets) |
+| [1025-divisor-game](https://github.com/prashant8941/DSA/tree/master/1025-divisor-game) |
 | [1096-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/prashant8941/DSA/tree/master/1096-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1121-partition-array-for-maximum-sum](https://github.com/prashant8941/DSA/tree/master/1121-partition-array-for-maximum-sum) |
 | [1130-last-stone-weight-ii](https://github.com/prashant8941/DSA/tree/master/1130-last-stone-weight-ii) |
@@ -991,6 +993,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Game Theory
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/prashant8941/DSA/tree/master/1025-divisor-game) |
 | [1240-stone-game-ii](https://github.com/prashant8941/DSA/tree/master/1240-stone-game-ii) |
 | [1522-stone-game-iii](https://github.com/prashant8941/DSA/tree/master/1522-stone-game-iii) |
 | [2039-sum-game](https://github.com/prashant8941/DSA/tree/master/2039-sum-game) |
@@ -1117,6 +1120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Brainteaser
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/prashant8941/DSA/tree/master/1025-divisor-game) |
 | [4062-transform-array-using-pair-operations](https://github.com/prashant8941/DSA/tree/master/4062-transform-array-using-pair-operations) |
 ## Bitmask
 |  |
@@ -1130,4 +1134,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/prashant8941/DSA/tree/master/0718-maximum-length-of-repeated-subarray) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/prashant8941/DSA/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
