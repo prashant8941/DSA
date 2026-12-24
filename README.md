@@ -329,6 +329,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/prashant8941/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/prashant8941/DSA/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/prashant8941/DSA/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/prashant8941/DSA/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/prashant8941/DSA/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prashant8941/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prashant8941/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1123,6 +1124,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/prashant8941/DSA/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/prashant8941/DSA/tree/master/1025-divisor-game) |
 | [4062-transform-array-using-pair-operations](https://github.com/prashant8941/DSA/tree/master/4062-transform-array-using-pair-operations) |
 ## Bitmask
