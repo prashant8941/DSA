@@ -1160,4 +1160,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/prashant8941/DSA/tree/master/0278-first-bad-version) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/prashant8941/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
